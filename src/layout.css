@@ -1,0 +1,138 @@
+body {
+    background-color: #080c14;
+    color: #e8eaf0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(8, 12, 20, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header-inner {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0.85rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.brand-ball {
+    font-size: 2rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
+}
+
+.brand-title {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    letter-spacing: 0.04em;
+    color: #f0c94a;
+    line-height: 1;
+}
+
+.brand-sub {
+    font-size: 0.72rem;
+    color: #6b7590;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+
+
+.header-legend {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+}
+
+.legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.legend-winner {
+    background: #22c55e;
+}
+
+.legend-loser {
+    background: #3a4360;
+}
+
+.legend-pending {
+    background: #3a4360;
+}
+
+
+
+
+
+
+
+.bracket-page {
+    padding: 2rem 1rem 4rem;
+}
+
+.bracket-scroll-wrapper {
+    overflow-x: auto;
+    padding-bottom: 1rem;
+}
+
+.bracket-grid {
+    display: flex;
+    align-items: flex-start;
+    gap: 0;
+    min-width: 900px;
+    padding: 0 1rem;
+}
+
+
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logout-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    opacity: 0.9;
+}
+
+.auth-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+.user-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
